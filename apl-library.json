@@ -1,20 +1,20 @@
 {
-  "name": "k5test",
-  "package": "k5test",
-  "version": "1.0.0",
-  "title": "مكتبة k5test — مكتبة k5test للغة APL للغة APL",
-  "description": "مكتبة k5test للغة APL. كلمات عربية للغة APL تلف حزمة k5test.",
-  "entry": "k5test_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "k5test"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "k5test"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-k5test"
+ "name": "k5test",
+ "package": "k5test",
+ "version": "1.0.0",
+ "title": "مكتبة k5test للغة APL",
+ "description": "مكتبة k5test للغة APL. كلمات عربية للغة APL تلف حزمة k5test.",
+ "entry": "k5test_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "k5test"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "k5test"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-k5test"
 }
