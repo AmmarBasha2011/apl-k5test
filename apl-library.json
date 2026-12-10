@@ -3,7 +3,7 @@
  "package": "k5test",
  "version": "1.0.0",
  "title": "مكتبة k5test للغة APL",
- "description": "مكتبة k5test للغة APL. كلمات عربية للغة APL تلف حزمة k5test.",
+ "description": "اختبار التطبيقات في بيئات Kerberos معزولة بأسماء عربية: إنشاء قواعد البيانات وإيقافها.",
  "entry": "k5test_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
